@@ -1,0 +1,19 @@
+# Python virtual environments & cache
+ml-service/.venv/
+ml-service/venv/
+**/__pycache__/
+*.py[cod]
+
+# Java / Maven / Eclipse build outputs & IDE metadata
+career-web-app/target/
+**/.classpath
+**/.project
+**/.settings/
+.vscode/
+
+# Sensitive local database configuration
+career-web-app/src/main/resources/hibernate.cfg.xml
+
+# OS temporary files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,67 @@
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.auth-bg {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f4c75 100%);
+}
+
+.upload-zone {
+    border: 2px dashed #94a3b8;
+    border-radius: 1rem;
+    background-color: #f8fafc;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.upload-zone:hover,
+.upload-zone.dragover {
+    border-color: #0d6efd;
+    background-color: #eff6ff;
+}
+
+.stat-card {
+    border: none;
+    border-radius: 0.85rem;
+    transition: transform 0.15s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+}
+
+.skill-badge {
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 0.45em 0.8em;
+    border-radius: 999px;
+}
+
+.score-circle {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    border: 8px solid #e2e8f0;
+}
+
+.score-circle.score-high {
+    border-color: #198754;
+    color: #198754;
+}
+
+.score-circle.score-mid {
+    border-color: #0d6efd;
+    color: #0d6efd;
+}
+
+.score-circle.score-low {
+    border-color: #fd7e14;
+    color: #fd7e14;
+}
